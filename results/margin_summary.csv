@@ -1,0 +1,17 @@
+check_id,failure_mode,revision,basis,FS,applied_limit,allowable,units,MS,source,note,meets_target
+L1,Lug net-section tension,A/B,ultimate,1.61,5000,45240,N,4.6199,hand-calc,"A_t=180 mm2, K_tu=0.867",True
+L2,Lug shear tear-out (40 deg),A/B,ultimate,1.61,5000,36961,N,3.5915,hand-calc,"A_sh=199 mm2, e/D=1.62",True
+L3,Pin bearing,A/B,ultimate,1.61,5220.2,46880,N,4.578,hand-calc,A_br=80 mm2; Fbru valid for e/D>=1.5 (e/D=1.62),True
+L4,Lug oblique-load interaction,A/B,ultimate,1.61,0.16191,0.62112,-,2.8362,hand-calc,"Ra=0.218, Rtr=0.110, Ra^1.6+Rtr^1.6=0.116, K_tr=0.950",True
+J1,Bolted joint separation,A/B,ultimate (sep.),1.61,3256.2,10107,N,0.92778,hand-calc,"phi=0.299, Fi_min=7089 N",True
+J2,Bolt tension (preload + phi*P_ext),A/B,ultimate,1.61,8697,13733,N,0.57904,hand-calc,"P_b,max=14002 N",True
+J3,Bolt shear,A/B,ultimate,1.61,375,13266,N,20.973,hand-calc,"threads in shear plane (As), friction ignored",True
+J4,Bolt shear-tension interaction,A/B,ultimate,1.61,0.63493,1,-,0.57498,hand-calc,"Rt=0.633, Rs=0.046, Rt^2+Rs^2<=1",True
+R1y,Root bending + shear (yield),A,yield,1.25,27.496,241,MPa,6.0119,hand-calc,"x=55.8 mm, sigma_max=27.5 MPa, tau_max=4.4 MPa, A=510 mm2",True
+R1u,Root bending + shear (ultimate),A,ultimate,1.4,27.496,290,MPa,6.5335,hand-calc,"x=55.8 mm, sigma_max=27.5 MPa, tau_max=4.4 MPa, A=510 mm2",True
+R1y,Root bending + shear (yield),B,yield,1.25,71.624,241,MPa,1.6918,hand-calc,"x=23.2 mm, sigma_max=71.6 MPa, tau_max=2.6 MPa, A=139 mm2",True
+R1u,Root bending + shear (ultimate),B,ultimate,1.4,71.624,290,MPa,1.8921,hand-calc,"x=23.2 mm, sigma_max=71.6 MPa, tau_max=2.6 MPa, A=139 mm2",True
+F1A,"FEA first yield (linear, peak von Mises)",A,yield,1.25,38.595,241,MPa,3.9954,FEA Q4 linear,"peak at x=10.0, y=34.3 mm",True
+F1B,"FEA first yield (linear, peak von Mises)",B,yield,1.25,125.39,241,MPa,0.53765,FEA Q4 linear,"peak at x=10.6, y=34.1 mm",True
+F2B,FEA yield onset load factor (nonlinear),B,yield,1.25,1,1.9221,LF,0.53765,FEA J2 nonlinear,first yield at 1.922x limit,True
+F3B,FEA ultimate failure load factor (nonlinear),B,ultimate,1.4,1,3.4179,LF,1.4414,FEA J2 nonlinear,"eps_p,u reached at 3.42x limit",True

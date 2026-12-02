@@ -1,0 +1,868 @@
+{
+  "project": "Aerospace actuator clevis mount - 6061-T6",
+  "units": "N, mm, MPa, kg",
+  "material": {
+    "name": "6061-T6 (MMPDS A-basis)",
+    "Fty": 241.0,
+    "Ftu": 290.0,
+    "Fsu": 186.0,
+    "Fbru": 586.0,
+    "E": 68900.0,
+    "nu": 0.33,
+    "rho": 2.7e-06,
+    "Et": 700.0,
+    "H_hardening": 707.1847507331378,
+    "eps_p_ult": 0.06928882438316401
+  },
+  "loads": {
+    "P_axial": 5000.0,
+    "V_trans": 1500.0
+  },
+  "factors": {
+    "FS_y": 1.25,
+    "FS_u": 1.4,
+    "FF": 1.15,
+    "MS_target": 0.25
+  },
+  "geometry": {
+    "t": 10.0,
+    "x_s": 6.0,
+    "Hb": 40.0,
+    "r_f": 6.0,
+    "L": 120.0,
+    "h_end": 13.0,
+    "x_pin": 107.0,
+    "d_pin": 8.0,
+    "t_web": 0.0,
+    "flange_min": 3.0,
+    "rib_min": 3.5,
+    "corner_r": 4.0,
+    "x_pocket0": 16.0,
+    "x_pocket1": 96.0,
+    "ha": 34.0,
+    "W_lug": 26.0,
+    "e_lug": 13.0,
+    "x_root": 12.0
+  },
+  "bolts": {
+    "name": "M6x1 Grade 12.9 / A286-class",
+    "n": 4,
+    "d": 6.0,
+    "d_hole": 6.6,
+    "As": 20.1,
+    "Ab": 28.274333882308138,
+    "Ftu": 1100.0,
+    "Fty": 900.0,
+    "Fsu": 660.0,
+    "Eb": 201000.0,
+    "preload_frac": 0.55,
+    "preload_scatter": 0.25,
+    "relax_loss": 0.05,
+    "pitch_y": 20.0,
+    "pitch_z": 20.0,
+    "L_unthreaded": 10.0,
+    "L_threaded": 6.0,
+    "D_washer": 12.0,
+    "grip_member_E": 68900.0
+  },
+  "joint": {
+    "kb_N_per_mm": 308194.70681665617,
+    "kc_N_per_mm": 724041.8793783509,
+    "phi": 0.2985698346080837,
+    "external_load_factor": 0.2985698346080837,
+    "preload_nominal_N": 9949.500000000002,
+    "preload_max_N": 12436.875000000002,
+    "preload_min_N": 7089.018750000001,
+    "P_ext_per_bolt_limit_N": 3256.25,
+    "T_axial_N": 1250.0,
+    "T_moment_N": 2006.25,
+    "V_per_bolt_limit_N": 375.0,
+    "separation_load_N": 10106.521076177398,
+    "bolt_max_tension_ult_N": 14002.146018547544,
+    "clamp_remaining_at_limit_N": 4804.986773942574,
+    "torque_Nm_nut_factor_0p2": 11.939400000000003
+  },
+  "convergence_extrapolated": {
+    "peak_vm_MPa": {
+      "observed_order": 0.6790495094696527,
+      "extrapolated": 40.31634270526698,
+      "fine_error_pct": 2.666373778465796
+    },
+    "tip_defl_mm": {
+      "observed_order": 1.7948097482587178,
+      "extrapolated": 0.06402091174796798,
+      "fine_error_pct": 0.006368668199136157
+    }
+  },
+  "convergence": {
+    "levels": [
+      {
+        "level": "Coarse",
+        "h_mm": 1.0,
+        "n_elem": 8160,
+        "n_dof": 16698,
+        "peak_vm_MPa": 37.56065055091583,
+        "peak_x_mm": 10.46497783349383,
+        "peak_y_mm": 34.133917021695446,
+        "tip_ux_mm": 0.01859466133878586,
+        "tip_uy_mm": -0.06120974691507782,
+        "tip_defl_mm": 0.06397182620272784
+      },
+      {
+        "level": "Medium",
+        "h_mm": 0.5,
+        "n_elem": 32640,
+        "n_dof": 66034,
+        "peak_vm_MPa": 38.595201789920026,
+        "peak_x_mm": 9.974742762957694,
+        "peak_y_mm": 34.314448483016086,
+        "tip_ux_mm": 0.018583321103577816,
+        "tip_uy_mm": -0.06124970301865924,
+        "tip_defl_mm": 0.06400676482304535,
+        "rel_change_peak_pct": 2.680517761340971,
+        "rel_change_tip_pct": 0.054585824504794295
+      },
+      {
+        "level": "Fine",
+        "h_mm": 0.25,
+        "n_elem": 130560,
+        "n_dof": 262626,
+        "peak_vm_MPa": 39.24135831493734,
+        "peak_x_mm": 10.037745875448822,
+        "peak_y_mm": 34.309849286794794,
+        "tip_ux_mm": 0.018579063591883303,
+        "tip_uy_mm": -0.06126151721446944,
+        "tip_defl_mm": 0.06401683446852069,
+        "rel_change_peak_pct": 1.6466211995810287,
+        "rel_change_tip_pct": 0.01572968354174538
+      }
+    ],
+    "converged": true,
+    "criterion": "Fine vs Medium change < 2 % in peak von Mises and tip deflection"
+  },
+  "station_correlation": [
+    {
+      "label": "sigma_xx top fibre x=25 mm",
+      "x_mm": 25.0,
+      "hand_MPa": 26.576959152704177,
+      "fea_MPa": 25.01849613732212,
+      "kind": "normal"
+    },
+    {
+      "label": "sigma_xx top fibre x=50 mm",
+      "x_mm": 50.0,
+      "hand_MPa": 27.507038290473133,
+      "fea_MPa": 27.0771061948887,
+      "kind": "normal"
+    },
+    {
+      "label": "sigma_xx top fibre x=75 mm",
+      "x_mm": 75.0,
+      "hand_MPa": 26.701575775805544,
+      "fea_MPa": 26.729790869085306,
+      "kind": "normal"
+    },
+    {
+      "label": "tau_avg = V/A  x=50 mm",
+      "x_mm": 50.0,
+      "hand_MPa": 2.8209481520177615,
+      "fea_MPa": 2.818400740664996,
+      "kind": "shear"
+    }
+  ],
+  "fillet_Kt": {
+    "x_peak_mm": 10.037745875448822,
+    "y_peak_mm": 34.309849286794794,
+    "nominal_MPa": 25.76728843349197,
+    "peak_MPa": 39.24135831493734,
+    "Kt": 1.5229137678271165
+  },
+  "equilibrium_revA_fine": {
+    "sum_Rx": -4999.99999999843,
+    "sum_Ry": 1499.9999999505455,
+    "sum_Fx": 5000.0,
+    "sum_Fy": -1499.9999999999998,
+    "resid_Fx": 1.5697878552600741e-09,
+    "resid_Fy": -4.945422915625386e-08,
+    "resid_M": -5.031324690207839e-06
+  },
+  "simp": {
+    "h_mm": 1.0,
+    "penalty": 3.0,
+    "filter_radius_mm": 2.6,
+    "vf_design_zone": 0.32,
+    "iterations": 138,
+    "compliance_first": 3994.445101407966,
+    "compliance_last": 565.6365067518418,
+    "gray_fraction": 0.16397058823529412,
+    "load_cases": "nominal and mirrored transverse load (symmetric topology)",
+    "history": [
+      {
+        "iter": 1,
+        "compliance": 3994.445101407966,
+        "change": 0.17284769175459763
+      },
+      {
+        "iter": 5,
+        "compliance": 1333.5595286598905,
+        "change": 0.12930745265382315
+      },
+      {
+        "iter": 9,
+        "compliance": 1016.2912990983674,
+        "change": 0.15571675444403843
+      },
+      {
+        "iter": 13,
+        "compliance": 803.9087959886236,
+        "change": 0.150513392601193
+      },
+      {
+        "iter": 17,
+        "compliance": 724.1415758090195,
+        "change": 0.06943377936468409
+      },
+      {
+        "iter": 21,
+        "compliance": 706.4819671399202,
+        "change": 0.03405723169204733
+      },
+      {
+        "iter": 25,
+        "compliance": 701.5923743872286,
+        "change": 0.02122773296185934
+      },
+      {
+        "iter": 29,
+        "compliance": 699.5157908718186,
+        "change": 0.015751574867823886
+      },
+      {
+        "iter": 33,
+        "compliance": 698.6291880382495,
+        "change": 0.010572613912515516
+      },
+      {
+        "iter": 37,
+        "compliance": 698.4301627319225,
+        "change": 0.010252417254733914
+      },
+      {
+        "iter": 41,
+        "compliance": 698.7527941705654,
+        "change": 0.011820477716243949
+      },
+      {
+        "iter": 45,
+        "compliance": 699.4935687898882,
+        "change": 0.013419332873641165
+      },
+      {
+        "iter": 49,
+        "compliance": 700.5986759729876,
+        "change": 0.016521611731923125
+      },
+      {
+        "iter": 53,
+        "compliance": 702.1136911077691,
+        "change": 0.02239134080053584
+      },
+      {
+        "iter": 57,
+        "compliance": 704.0903800627266,
+        "change": 0.032240418114005354
+      },
+      {
+        "iter": 61,
+        "compliance": 706.6458504741028,
+        "change": 0.04554769385594859
+      },
+      {
+        "iter": 65,
+        "compliance": 708.4184962639358,
+        "change": 0.07005525252631106
+      },
+      {
+        "iter": 69,
+        "compliance": 706.7162457953839,
+        "change": 0.08044326880581948
+      },
+      {
+        "iter": 73,
+        "compliance": 700.4152885272364,
+        "change": 0.0818789245899253
+      },
+      {
+        "iter": 77,
+        "compliance": 691.9991306310753,
+        "change": 0.08687754443084494
+      },
+      {
+        "iter": 81,
+        "compliance": 680.9510411818175,
+        "change": 0.15475658789015068
+      },
+      {
+        "iter": 85,
+        "compliance": 664.6230197398388,
+        "change": 0.07413236391199829
+      },
+      {
+        "iter": 89,
+        "compliance": 658.4408339635845,
+        "change": 0.08098203456643382
+      },
+      {
+        "iter": 93,
+        "compliance": 652.9187643247931,
+        "change": 0.08324445141499515
+      },
+      {
+        "iter": 97,
+        "compliance": 647.1449178540153,
+        "change": 0.091434696789223
+      },
+      {
+        "iter": 101,
+        "compliance": 640.8195924703618,
+        "change": 0.09681090530103142
+      },
+      {
+        "iter": 105,
+        "compliance": 633.6323828919767,
+        "change": 0.10821266039293442
+      },
+      {
+        "iter": 109,
+        "compliance": 625.659618591943,
+        "change": 0.11976563246507788
+      },
+      {
+        "iter": 113,
+        "compliance": 616.0161158300658,
+        "change": 0.15263917621458856
+      },
+      {
+        "iter": 117,
+        "compliance": 591.3108741937217,
+        "change": 0.18262799221495507
+      },
+      {
+        "iter": 121,
+        "compliance": 570.341044259472,
+        "change": 0.07432191179085035
+      },
+      {
+        "iter": 125,
+        "compliance": 567.5431928842844,
+        "change": 0.03986189680996638
+      },
+      {
+        "iter": 129,
+        "compliance": 566.313540199739,
+        "change": 0.02509500690655564
+      },
+      {
+        "iter": 133,
+        "compliance": 565.8542950175691,
+        "change": 0.016083445084458248
+      },
+      {
+        "iter": 137,
+        "compliance": 565.6676853536025,
+        "change": 0.010424173785045454
+      }
+    ]
+  },
+  "design_search": {
+    "status": "feasible",
+    "chosen": {
+      "vf": 0.32,
+      "target_MR": 0.44
+    },
+    "candidates": [
+      {
+        "vf": 0.33,
+        "target_MR": 0.44,
+        "MR": 0.36641144808875076,
+        "threshold": 0.94999999307096,
+        "n_pockets": 1,
+        "peak_vm_MPa": 123.43989594794205,
+        "MS_fea_yield": 0.5618937339457009,
+        "MS_hand_root": 1.7048877984669653
+      },
+      {
+        "vf": 0.33,
+        "target_MR": 0.36,
+        "MR": 0.35998210391852703,
+        "threshold": 0.8951641667634249,
+        "n_pockets": 1,
+        "peak_vm_MPa": 120.17488359458254,
+        "MS_fea_yield": 0.6043285770962159,
+        "MS_hand_root": 1.842130028461177
+      },
+      {
+        "vf": 0.32,
+        "target_MR": 0.44,
+        "MR": 0.3716379940916641,
+        "threshold": 0.94999999307096,
+        "n_pockets": 1,
+        "peak_vm_MPa": 125.3857729220408,
+        "MS_fea_yield": 0.5376545161935902,
+        "MS_hand_root": 1.6918468051688929
+      },
+      {
+        "vf": 0.32,
+        "target_MR": 0.36,
+        "MR": 0.35977765481224827,
+        "threshold": 0.8363271663337946,
+        "n_pockets": 1,
+        "peak_vm_MPa": 120.33139631612507,
+        "MS_fea_yield": 0.6022418579228581,
+        "MS_hand_root": 1.837583594565634
+      },
+      {
+        "vf": 0.31,
+        "target_MR": 0.44,
+        "MR": 0.4420476250259565,
+        "threshold": 0.29960831843316565,
+        "n_pockets": 1,
+        "peak_vm_MPa": 434.5614557902015,
+        "MS_fea_yield": -0.5563343287098146,
+        "MS_hand_root": 1.400160216282491
+      },
+      {
+        "vf": 0.31,
+        "target_MR": 0.42,
+        "MR": 0.4200084451726295,
+        "threshold": 0.2916544180363417,
+        "n_pockets": 2,
+        "peak_vm_MPa": 359.0823357475846,
+        "MS_fea_yield": -0.4630757884578095,
+        "MS_hand_root": 1.400160216282491
+      },
+      {
+        "vf": 0.31,
+        "target_MR": 0.4,
+        "MR": 0.4000539472305535,
+        "threshold": 0.2557262510806321,
+        "n_pockets": 4,
+        "peak_vm_MPa": 164.00999612736098,
+        "MS_fea_yield": 0.17553810470358355,
+        "MS_hand_root": 1.4079749054078952
+      },
+      {
+        "vf": 0.31,
+        "target_MR": 0.38,
+        "MR": 0.3802197061174238,
+        "threshold": 0.1718802390247584,
+        "n_pockets": 4,
+        "peak_vm_MPa": 163.50976575184117,
+        "MS_fea_yield": 0.17913446400878974,
+        "MS_hand_root": 1.539056887822945
+      },
+      {
+        "vf": 0.31,
+        "target_MR": 0.36,
+        "MR": 0.359889378610011,
+        "threshold": 0.09684901900589468,
+        "n_pockets": 4,
+        "peak_vm_MPa": 147.17853383011126,
+        "MS_fea_yield": 0.30997364209749345,
+        "MS_hand_root": 1.6789073420766933
+      },
+      {
+        "vf": 0.3,
+        "target_MR": 0.44,
+        "MR": 0.4374851081937122,
+        "threshold": 0.30285282753407955,
+        "n_pockets": 1,
+        "peak_vm_MPa": 496.4639480055445,
+        "MS_fea_yield": -0.6116535736894095,
+        "MS_hand_root": 1.2735361204334295
+      },
+      {
+        "vf": 0.3,
+        "target_MR": 0.42,
+        "MR": 0.4193495457583534,
+        "threshold": 0.28616965331137184,
+        "n_pockets": 4,
+        "peak_vm_MPa": 162.04786590534937,
+        "MS_fea_yield": 0.18977191660526205,
+        "MS_hand_root": 1.277264122454886
+      },
+      {
+        "vf": 0.3,
+        "target_MR": 0.4,
+        "MR": 0.39997309484347104,
+        "threshold": 0.23820367909967904,
+        "n_pockets": 4,
+        "peak_vm_MPa": 164.41306639892056,
+        "MS_fea_yield": 0.17265618982011643,
+        "MS_hand_root": 1.400160216282491
+      },
+      {
+        "vf": 0.3,
+        "target_MR": 0.38,
+        "MR": 0.38000818581816126,
+        "threshold": 0.15346752099692829,
+        "n_pockets": 4,
+        "peak_vm_MPa": 161.1604952480887,
+        "MS_fea_yield": 0.1963229555928443,
+        "MS_hand_root": 1.4197713675175465
+      },
+      {
+        "vf": 0.3,
+        "target_MR": 0.36,
+        "MR": 0.3605086117181863,
+        "threshold": 0.08501681022346019,
+        "n_pockets": 4,
+        "peak_vm_MPa": 158.61974841245106,
+        "MS_fea_yield": 0.21548547346495428,
+        "MS_hand_root": 1.555532985367464
+      }
+    ]
+  },
+  "equilibrium_revB": {
+    "sum_Rx": -4999.999999995573,
+    "sum_Ry": 1499.999999939043,
+    "sum_Fx": 5000.000000000001,
+    "sum_Fy": -1500.0000000000002,
+    "resid_Fx": 4.428329702932388e-09,
+    "resid_Fy": -6.095729077060241e-08,
+    "resid_M": -5.447480361908674e-06
+  },
+  "mass": {
+    "revA_kg": 0.1614525391040488,
+    "revB_kg": 0.10145064133041416,
+    "revA_g": 161.4525391040488,
+    "revB_g": 101.45064133041416,
+    "reduction_pct": 37.1637994091664,
+    "revA_area_mm2": 5979.723670520327,
+    "revB_area_mm2": 3757.4311603857095,
+    "note": "web-prism mass (profile area x thickness x density); fasteners/pin excluded"
+  },
+  "revA": {
+    "peak_vm_MPa": 38.595201789920026,
+    "peak_loc_mm": [
+      9.974742762957694,
+      34.314448483016086
+    ],
+    "tip_uy_mm": -0.06124970301865924,
+    "tip_ux_mm": 0.018583321103577816,
+    "tip_stiffness_N_per_mm": 81556.27407332705,
+    "root_section": {
+      "vm": 27.49625144265262,
+      "sig": 27.496212888235057,
+      "tau": 4.412106604337378,
+      "x": 55.75,
+      "y": 25.416035578262616,
+      "A": 509.8611111111111,
+      "I": 110452.21209267472
+    },
+    "MS_fea_yield": 3.9954396157699037,
+    "first_yield_LF": 6.24429951971238
+  },
+  "revB": {
+    "peak_vm_MPa": 125.3857729220408,
+    "peak_loc_mm": [
+      10.592184773440865,
+      34.12980360994595
+    ],
+    "tip_uy_mm": -0.15242957599104764,
+    "tip_ux_mm": 0.04302649633131254,
+    "tip_stiffness_N_per_mm": 32958.47192774702,
+    "root_section": {
+      "vm": 71.6236895910216,
+      "sig": 71.62365468202286,
+      "tau": 2.5646378402924257,
+      "x": 23.25,
+      "y": 31.71638762844485,
+      "A": 138.70520469487423,
+      "I": 111996.10295140656
+    },
+    "n_pockets": 1,
+    "MS_fea_yield": 0.5376545161935902,
+    "first_yield_LF_linear": 1.9220681452419877,
+    "pocket_threshold": 0.94999999307096,
+    "pocket_area_mm2": 2222.292510134617
+  },
+  "nonlinear": {
+    "model": "J2 von Mises, bilinear isotropic hardening, plane stress (radial return + consistent tangent, Newton-Raphson)",
+    "n_steps": 31,
+    "first_yield_LF": 1.9220681452419877,
+    "first_yield_bracket_LF": [
+      1.9,
+      1.92207
+    ],
+    "first_yield_resultant_N": 10033.490283669775,
+    "first_yield_in_run_confirmed": true,
+    "ultimate_failure_LF": 3.417930291089152,
+    "ultimate_failure_found": true,
+    "ultimate_failure_within_2p5": false,
+    "failure_criterion": "peak equivalent plastic strain reaches eps_p,u = 0.0693 (flow stress = Ftu)",
+    "max_LF_run": 3.5,
+    "peak_vm_at_2p5_MPa": 242.4253443940211,
+    "peak_eps_p_at_2p5": 0.002015518677811419,
+    "plastic_zone_pct_at_2p5": 0.34058014184224916,
+    "plastic_zone_pct_at_ult_design": 0.0,
+    "tip_disp_at_limit_mm": 0.15838577911241694,
+    "tip_disp_at_2p5_mm": 0.39914879471355214
+  },
+  "margins": {
+    "rows": [
+      {
+        "check_id": "L1",
+        "failure_mode": "Lug net-section tension",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 5000.0,
+        "allowable": 45240.0,
+        "units": "N",
+        "MS": 4.6198757763975165,
+        "source": "hand-calc",
+        "note": "A_t=180 mm2, K_tu=0.867"
+      },
+      {
+        "check_id": "L2",
+        "failure_mode": "Lug shear tear-out (40 deg)",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 5000.0,
+        "allowable": 36961.25868638961,
+        "units": "N",
+        "MS": 3.5914607063838027,
+        "source": "hand-calc",
+        "note": "A_sh=199 mm2, e/D=1.62"
+      },
+      {
+        "check_id": "L3",
+        "failure_mode": "Pin bearing",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 5220.153254455275,
+        "allowable": 46880.0,
+        "units": "N",
+        "MS": 4.577999534306532,
+        "source": "hand-calc",
+        "note": "A_br=80 mm2; Fbru valid for e/D>=1.5 (e/D=1.62)"
+      },
+      {
+        "check_id": "L4",
+        "failure_mode": "Lug oblique-load interaction",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 0.1619102225286651,
+        "allowable": 0.6211180124223603,
+        "units": "-",
+        "MS": 2.836187750976598,
+        "source": "hand-calc",
+        "note": "Ra=0.218, Rtr=0.110, Ra^1.6+Rtr^1.6=0.116, K_tr=0.950"
+      },
+      {
+        "check_id": "J1",
+        "failure_mode": "Bolted joint separation",
+        "revision": "A/B",
+        "basis": "ultimate (sep.)",
+        "FS": 1.6099999999999999,
+        "applied_limit": 3256.25,
+        "allowable": 10106.521076177398,
+        "units": "N",
+        "MS": 0.9277826589911704,
+        "source": "hand-calc",
+        "note": "phi=0.299, Fi_min=7089 N"
+      },
+      {
+        "check_id": "J2",
+        "failure_mode": "Bolt tension (preload + phi*P_ext)",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 8696.985104687916,
+        "allowable": 13732.919254658385,
+        "units": "N",
+        "MS": 0.5790436673573192,
+        "source": "hand-calc",
+        "note": "P_b,max=14002 N"
+      },
+      {
+        "check_id": "J3",
+        "failure_mode": "Bolt shear",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 375.0,
+        "allowable": 13266.000000000002,
+        "units": "N",
+        "MS": 20.97267080745342,
+        "source": "hand-calc",
+        "note": "threads in shear plane (As), friction ignored"
+      },
+      {
+        "check_id": "J4",
+        "failure_mode": "Bolt shear-tension interaction",
+        "revision": "A/B",
+        "basis": "ultimate",
+        "FS": 1.6099999999999999,
+        "applied_limit": 0.6349279069972811,
+        "allowable": 1.0,
+        "units": "-",
+        "MS": 0.5749819609114808,
+        "source": "hand-calc",
+        "note": "Rt=0.633, Rs=0.046, Rt^2+Rs^2<=1"
+      },
+      {
+        "check_id": "R1y",
+        "failure_mode": "Root bending + shear (yield)",
+        "revision": "A",
+        "basis": "yield",
+        "FS": 1.25,
+        "applied_limit": 27.49625144265262,
+        "allowable": 241.0,
+        "units": "MPa",
+        "MS": 6.011864886459598,
+        "source": "hand-calc",
+        "note": "x=55.8 mm, sigma_max=27.5 MPa, tau_max=4.4 MPa, A=510 mm2"
+      },
+      {
+        "check_id": "R1u",
+        "failure_mode": "Root bending + shear (ultimate)",
+        "revision": "A",
+        "basis": "ultimate",
+        "FS": 1.4,
+        "applied_limit": 27.49625144265262,
+        "allowable": 290.0,
+        "units": "MPa",
+        "MS": 6.5334944319549635,
+        "source": "hand-calc",
+        "note": "x=55.8 mm, sigma_max=27.5 MPa, tau_max=4.4 MPa, A=510 mm2"
+      },
+      {
+        "check_id": "R1y",
+        "failure_mode": "Root bending + shear (yield)",
+        "revision": "B",
+        "basis": "yield",
+        "FS": 1.25,
+        "applied_limit": 71.6236895910216,
+        "allowable": 241.0,
+        "units": "MPa",
+        "MS": 1.6918468051688929,
+        "source": "hand-calc",
+        "note": "x=23.2 mm, sigma_max=71.6 MPa, tau_max=2.6 MPa, A=139 mm2"
+      },
+      {
+        "check_id": "R1u",
+        "failure_mode": "Root bending + shear (ultimate)",
+        "revision": "B",
+        "basis": "ultimate",
+        "FS": 1.4,
+        "applied_limit": 71.6236895910216,
+        "allowable": 290.0,
+        "units": "MPa",
+        "MS": 1.892099783265334,
+        "source": "hand-calc",
+        "note": "x=23.2 mm, sigma_max=71.6 MPa, tau_max=2.6 MPa, A=139 mm2"
+      },
+      {
+        "check_id": "F1A",
+        "failure_mode": "FEA first yield (linear, peak von Mises)",
+        "revision": "A",
+        "basis": "yield",
+        "FS": 1.25,
+        "applied_limit": 38.595201789920026,
+        "allowable": 241.0,
+        "units": "MPa",
+        "MS": 3.9954396157699037,
+        "source": "FEA Q4 linear",
+        "note": "peak at x=10.0, y=34.3 mm"
+      },
+      {
+        "check_id": "F1B",
+        "failure_mode": "FEA first yield (linear, peak von Mises)",
+        "revision": "B",
+        "basis": "yield",
+        "FS": 1.25,
+        "applied_limit": 125.3857729220408,
+        "allowable": 241.0,
+        "units": "MPa",
+        "MS": 0.5376545161935902,
+        "source": "FEA Q4 linear",
+        "note": "peak at x=10.6, y=34.1 mm"
+      },
+      {
+        "check_id": "F2B",
+        "failure_mode": "FEA yield onset load factor (nonlinear)",
+        "revision": "B",
+        "basis": "yield",
+        "FS": 1.25,
+        "applied_limit": 1.0,
+        "allowable": 1.9220681452419877,
+        "units": "LF",
+        "MS": 0.5376545161935902,
+        "source": "FEA J2 nonlinear",
+        "note": "first yield at 1.922x limit"
+      },
+      {
+        "check_id": "F3B",
+        "failure_mode": "FEA ultimate failure load factor (nonlinear)",
+        "revision": "B",
+        "basis": "ultimate",
+        "FS": 1.4,
+        "applied_limit": 1.0,
+        "allowable": 3.417930291089152,
+        "units": "LF",
+        "MS": 1.4413787793493946,
+        "source": "FEA J2 nonlinear",
+        "note": "eps_p,u reached at 3.42x limit"
+      }
+    ],
+    "min_MS_revB": 0.5376545161935902,
+    "governing_revB": "FEA first yield (linear, peak von Mises)",
+    "all_revB_pass": true,
+    "figure_modes": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "J1",
+      "J3",
+      "J4",
+      "R1y"
+    ]
+  },
+  "hand_calc_sections": {
+    "revA": {
+      "vm": 27.49625144265262,
+      "sig": 27.496212888235057,
+      "tau": 4.412106604337378,
+      "x": 55.75,
+      "y": 25.416035578262616,
+      "A": 509.8611111111111,
+      "I": 110452.21209267472
+    },
+    "revB": {
+      "vm": 71.6236895910216,
+      "sig": 71.62365468202286,
+      "tau": 2.5646378402924257,
+      "x": 23.25,
+      "y": 31.71638762844485,
+      "A": 138.70520469487423,
+      "I": 111996.10295140656
+    }
+  },
+  "export": {
+    "apdl": {
+      "n_nodes": 24369,
+      "n_elems": 23754
+    },
+    "calculix": {
+      "n_nodes": 24369,
+      "n_elems": 23754
+    }
+  },
+  "timing_s": 165.94860816001892
+}
