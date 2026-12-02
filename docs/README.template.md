@@ -104,6 +104,14 @@ mapdl -b -i fea_export/bracket_revB.mac -o revB.out
 
 These decks were generated and syntax-checked structurally (card presence, node/element/load counts — see `tests/`) but **not executed** with CalculiX or ANSYS in this repository; CalculiX/ANSYS were deliberately not installed on macOS ARM64.
 
+### 3D-printable STL export
+
+```bash
+.venv/bin/python src/export_stl.py     # needs trimesh, shapely, mapbox_earcut, manifold3d (in requirements.txt)
+```
+
+Writes watertight binary STLs (mm) `cad_export/clevis_revA.stl`, `cad_export/clevis_revB.stl` and `cad_export/stl_preview.png`. The flat mounting face sits at Z = 0 so the parts print upright without supports; the Rev B pockets come from the saved solver model, and both parts include the 80 x 80 mounting flange, 4 x Ø6.6 bolt holes and the Ø8 pin bore.
+
 ## 6. Verification (`pytest`)
 
 Global equilibrium (ΣF<sub>x</sub> = ΣF<sub>y</sub> = ΣM = 0 on reactions), constant-stress patch test on distorted meshes (< 0.5 %), mesh-convergence monotonicity and the <2 % criterion, positive Rev B margins and 35–45 % mass reduction, consistent-tangent finite-difference check of the J2 return mapping, elastic→plastic transition at F<sub>ty</sub> and recovery of the bilinear tangent modulus, and export-deck integrity.

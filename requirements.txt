@@ -3,3 +3,7 @@ scipy
 matplotlib
 pandas
 pytest
+trimesh
+shapely
+mapbox_earcut
+manifold3d
